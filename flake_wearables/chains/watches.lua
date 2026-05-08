@@ -1,4 +1,4 @@
-Config.Chains.Presets.Watches = {
+Config.Wearables.Presets.Watches = {
     watch = {
         male = {
             drawable = 4, texture = 0,

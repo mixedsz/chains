@@ -1,4 +1,4 @@
-Config.Chains.Presets.Chains = {
+Config.Wearables.Presets.Chains = {
     chain_gold = {
         male = {
             drawable = 10, texture = 0,

@@ -1,4 +1,4 @@
-Config.Chains.Presets.TShirt = {
+Config.Wearables.Presets.TShirt = {
     chain_wopp = {
         male = {
             drawable = 10, texture = 0,
