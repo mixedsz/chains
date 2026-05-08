@@ -1,4 +1,4 @@
-Config.Chains.Presets.Decals = {
+Config.Wearables.Presets.Decals = {
     chain_heart = {
         male = {
             drawable = 3, texture = 0,

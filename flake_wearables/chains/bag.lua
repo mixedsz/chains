@@ -1,4 +1,4 @@
-Config.Chains.Presets.Bag = {
+Config.Wearables.Presets.Bag = {
     chain_c4 = {
         male = {
             drawable = 5, texture = 0

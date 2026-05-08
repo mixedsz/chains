@@ -1,4 +1,4 @@
-Config.Chains.Presets.BProof = {
+Config.Wearables.Presets.BProof = {
     chain_pyramid = {
         male = {
             drawable = 21, texture = 0,
